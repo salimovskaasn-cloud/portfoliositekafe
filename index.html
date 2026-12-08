@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khazri Coffee House, Baku</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2335231a'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='38' fill='%23f6efe4' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Specialty coffee, fresh pastry and a quiet table in central Baku.">
+<meta name="theme-color" content="#f6efe4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#201813" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Khazri Coffee House, Baku">
+<meta property="og:description" content="Slow coffee in the city of winds. Specialty beans, patient brewing and warm pastry in central Baku.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6efe4;--alt:#eadcc8;--card:#fbf7f0;--ink:#35231a;--soft:#6d5648;--brown:#80583e;--caramel:#b98a5e;--dark:#35231a;--light:#f6efe4;--line:#ddc9ad;--shadow:0 18px 44px rgba(53,35,26,.12);--serif:"Cormorant Garamond",Georgia,serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#201813;--alt:#2b201a;--card:#342720;--ink:#f1e6d6;--soft:#cdbba7;--brown:#d3a77c;--line:#4a3a2e;--shadow:0 18px 44px rgba(0,0,0,.38);color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(3rem,7vw,6rem);letter-spacing:-.02em}
+h2{font-size:clamp(2.3rem,4.5vw,3.6rem);margin-bottom:1rem}
+h3{font-size:1.5rem}
+p{text-wrap:pretty}
+a{color:inherit}
+img{width:100%;height:100%;object-fit:cover;display:block}
+.wrap{width:min(1180px,100% - 2.5rem);margin:auto}
+section{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.alt{background:var(--alt)}
+.lead{color:var(--soft);max-width:36rem}
+.ph{position:relative;background:var(--caramel);overflow:hidden}
+.arch{border-radius:999px 999px 10px 10px}
+:focus-visible{outline:2px solid var(--brown);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:40;background:var(--card);padding:.5rem}
+header{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+@supports (backdrop-filter:blur(8px)){header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px)}}
+header.scrolled{box-shadow:0 10px 30px rgba(53,35,26,.08)}
+nav{display:flex;align-items:center;gap:1.35rem;min-height:76px}
+.logo{font:600 1.8rem/1 var(--serif);text-decoration:none;letter-spacing:.01em}
+nav ul{display:flex;align-items:center;gap:1.6rem;list-style:none;margin-left:auto}
+nav ul a{font-size:.95rem;text-decoration:none;padding:.35rem 0;background:linear-gradient(var(--caramel),var(--caramel)) 0 100%/0 1px no-repeat;transition:background-size .3s}
+nav ul a:hover,nav ul a[aria-current]{background-size:100% 1px}
+.lang{display:flex;gap:.12rem;padding:.18rem;border:1px solid var(--line);border-radius:99px}
+.lang button{font:inherit;font-size:.78rem;letter-spacing:.04em;color:inherit;background:none;border:0;border-radius:99px;padding:.3rem .55rem;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--dark);color:var(--light)}
+#burger{display:none;background:none;border:1px solid var(--line);border-radius:99px;color:inherit;font:inherit;font-size:.86rem;padding:.45rem .9rem;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.85rem 1.6rem;border:1px solid var(--brown);border-radius:99px;text-decoration:none;font-size:.95rem;transition:transform .25s,background .25s,color .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px);background:var(--caramel);border-color:var(--caramel);color:#24170f}
+.btn.fill{background:var(--dark);border-color:var(--dark);color:var(--light)}
+.btn.fill:hover{background:var(--brown);border-color:var(--brown);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,6rem);align-items:center}
+.hero{padding:clamp(2.5rem,6vw,5rem) 0 clamp(3.5rem,7vw,6rem)}
+.hero .ph{height:min(72svh,700px);min-height:420px;box-shadow:var(--shadow)}
+.eyebrow{display:flex;align-items:center;gap:.7rem;margin-bottom:1.2rem;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brown)}
+.eyebrow::before{content:"";width:2.2rem;height:1px;background:currentColor}
+.slogan{font:500 clamp(1.5rem,2.5vw,2rem)/1.3 var(--serif);color:var(--brown);margin:1.2rem 0}
+.rise>*{animation:rise .9s both}.rise>:nth-child(2){animation-delay:.12s}.rise>:nth-child(3){animation-delay:.24s}.rise>:nth-child(4){animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.js .reveal.in{opacity:1;transform:none}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.9rem 0 1.5rem}
+.filters button{font:inherit;font-size:.9rem;color:inherit;background:none;border:1px solid var(--caramel);border-radius:99px;padding:.4rem 1rem;cursor:pointer;transition:.25s}
+.filters button:hover{background:var(--card)}
+.filters button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:var(--light)}
+#items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(45%,205px),1fr));gap:1.15rem;transition:opacity .22s,transform .22s}
+#items.out{opacity:0;transform:translateY(8px)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.7rem .7rem 1rem;min-width:0;overflow-wrap:break-word;transition:border-color .25s,transform .25s,box-shadow .25s}
+.item:hover{border-color:var(--caramel);transform:translateY(-4px);box-shadow:var(--shadow)}
+.item figure{aspect-ratio:4/5;margin-bottom:.85rem}
+.item img{transition:transform .8s}
+.item:hover img{transform:scale(1.05)}
+.item .kind{display:block;margin-bottom:.1rem;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brown)}
+.item .row{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem}
+.item h3{font-size:1.28rem;line-height:1.15}
+.item b{font:500 .82rem Inter,system-ui,sans-serif;color:var(--brown);white-space:nowrap;background:var(--alt);padding:.12rem .5rem;border-radius:99px}
+.item p{margin-top:.35rem;color:var(--soft);font-size:.9rem;line-height:1.55}
+.noimg{background:linear-gradient(135deg,var(--alt),var(--card))}
+.noimg::after{content:"☕";position:absolute;inset:0;display:grid;place-items:center;font-size:2rem;opacity:.4}
+.favs{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.5rem}
+.fav{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.7rem .7rem 1.15rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.fav:hover{transform:translateY(-4px);border-color:var(--caramel);box-shadow:var(--shadow)}
+.fav .ph{aspect-ratio:4/5;margin-bottom:1rem}
+.fav h3{font-size:1.35rem;line-height:1.15}
+.fav p{margin-top:.3rem;color:var(--soft);font-size:.9rem;line-height:1.55}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:.8rem;margin-top:2.5rem}
+.gallery figure{position:relative;border-radius:10px;overflow:hidden}
+.gallery figure:first-child{grid-area:span 2/span 2}
+.gallery figure:nth-child(n+4){grid-column:span 2}
+.gallery img{transition:transform .8s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{position:absolute;left:.7rem;bottom:.7rem;background:var(--card);color:var(--ink);padding:.1rem .8rem;border-radius:99px;font-size:.82rem}
+.status{display:inline-flex;align-items:center;gap:.55rem;margin-bottom:1.1rem;font-size:.9rem;color:var(--soft)}
+.status .dot{width:.55rem;height:.55rem;border-radius:50%;background:#4a8c5c;box-shadow:0 0 0 4px rgba(74,140,92,.15)}
+.status.closed .dot{background:#b25b4a;box-shadow:0 0 0 4px rgba(178,91,74,.15)}
+dl div{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 1rem;border-bottom:1px solid var(--line);border-radius:8px}
+dl div.today{background:var(--card);font-weight:500}
+.map{height:380px;width:100%;border-radius:10px;background:var(--alt);display:block;box-shadow:var(--shadow)}
+address{font-style:normal;margin:1rem 0}
+footer{background:var(--dark);color:var(--light);padding:4.5rem 0 2rem}
+footer .foot-grid{display:grid;grid-template-columns:1.25fr .9fr 1fr;gap:clamp(2rem,5vw,4rem)}
+footer .logo{display:inline-block;margin-bottom:.5rem;font-size:2rem;color:var(--light)}
+footer h3{font-size:1.35rem;color:var(--light);margin-bottom:.7rem}
+footer p,footer address,footer small{color:#cdbba7}
+footer a{text-decoration:none;color:var(--light)}
+footer a:hover{color:var(--caramel)}
+footer address a{display:inline-block;padding:.12rem 0}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem 1.4rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(246,239,228,.18);font-size:.82rem}
+footer small a{text-decoration:underline;text-underline-offset:2px;color:inherit}
+.top::after{content:" ↑"}
+@media(prefers-color-scheme:dark){
+.btn.fill{background:var(--brown);border-color:var(--brown);color:#24170f}
+.btn.fill:hover{background:var(--caramel);border-color:var(--caramel);color:#24170f}
+.filters button[aria-pressed=true],.lang button[aria-pressed=true]{background:var(--brown);border-color:var(--brown);color:#24170f}
+}
+@media(max-width:900px){
+.two{grid-template-columns:1fr}.hero .ph{height:460px}
+.lang{margin-left:auto}
+nav ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:1rem;padding:1.4rem 1.25rem;background:var(--bg);border-bottom:1px solid var(--line);border-radius:0 0 14px 14px;box-shadow:0 22px 40px rgba(0,0,0,.18);visibility:hidden;opacity:0;transform:translateY(-8px);transition:.25s}
+nav ul.open{visibility:visible;opacity:1;transform:none}
+nav ul a{font-size:1.05rem;padding:.45rem 0}
+#burger{display:block}
+.favs{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:190px}
+footer .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){.filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.35rem;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.filters button{flex:0 0 auto}footer .foot-grid{grid-template-columns:1fr}#items{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.item{padding:.5rem .5rem .85rem}.item h3{font-size:1.08rem}.item p{font-size:.84rem}.item b{font-size:.72rem;padding:.1rem .4rem}}
+@media(max-width:360px){#items{grid-template-columns:1fr}}
+@media(max-width:520px){.item .row{display:block}.item b{display:inline-block;margin-top:.3rem}}
+@media(max-width:480px){.favs{grid-template-columns:1fr}.gallery{grid-auto-rows:150px}.foot-bottom{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="wrap" aria-label="Main">
+<a class="logo" href="#home">Khazri</a>
+<ul id="links">
+<li><a href="#about">About</a></li><li><a href="#menu">Menu</a></li><li><a href="#favorites">Favorites</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#visit">Visit</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+<div class="lang" role="group" aria-label="Language"><button data-l="en" aria-label="EN — English">EN</button><button data-l="ru" aria-label="RU — Русский">RU</button><button data-l="az" aria-label="AZ — Azərbaycan dili">AZ</button></div>
+<button id="burger" aria-expanded="false" aria-controls="links">Menu ☰</button>
+</nav>
+</header>
+<main id="main">
+<section class="hero" id="home">
+<div class="wrap two">
+<div class="rise">
+<p class="eyebrow">Specialty coffee · Baku · Since 2016</p>
+<h1>Khazri Coffee House</h1>
+<p class="slogan">Slow coffee in the city of winds.</p>
+<p class="lead">Carefully sourced beans, patient brewing and warm pastry, served in a calm room in the heart of Baku. Come in out of the wind and stay a while.</p>
+<div class="btns"><a class="btn fill" href="#menu">Explore Our Menu</a><a class="btn" href="#visit">Visit Us</a></div>
+</div>
+<div class="ph arch"><img data-id="1554118811-1e0d58224f24" data-w="1200" alt="Warmly lit coffee shop interior" fetchpriority="high"></div>
+</div>
+</section>
+
+<section class="alt" id="about">
+<div class="wrap two reveal">
+<div class="ph arch" style="aspect-ratio:4/5"><img data-id="1442512595331-e89e73853f31" data-w="800" alt="Coffee being brewed by hand" loading="lazy"></div>
+<div>
+<h2>Named for the north wind</h2>
+<p class="lead">When the khazri blows in from the Caspian, Baku looks for somewhere warm to sit. We wanted to be that place.</p><br>
+<p class="lead">We began with one espresso machine and a simple rule: no cup leaves the bar in a hurry. Today we choose seasonal single-origin beans, roast in small batches and bake each morning. The tradition of the long Azerbaijani tea table guides us too: nobody here will rush you.</p>
+</div>
+</div>
+</section>
+
+<section id="menu">
+<div class="wrap reveal">
+<h2>Our menu</h2>
+<p class="lead">Prices in AZN. Oat or almond milk +1.50, extra shot +1.50. Please tell us about any allergies.</p>
+<div class="filters" id="filters" role="group" aria-label="Filter menu"></div>
+<div id="items" aria-live="polite"></div>
+<noscript><p>Enable JavaScript to see the menu.</p></noscript>
+</div>
+</section>
+
+<section class="alt" id="favorites">
+<div class="wrap reveal">
+<h2>Our favorites</h2>
+<p class="lead">Four drinks our regulars come back for.</p>
+<div class="favs">
+<figure class="fav"><div class="ph arch"><img data-id="1509042239860-f550ce710b93" data-w="700" alt="Warm lattes with latte art on a café table" loading="lazy"></div><figcaption><h3>Saffron Honey Latte</h3><p>Saffron, mountain honey, silky milk. 9.50 AZN</p></figcaption></figure>
+<figure class="fav"><div class="ph arch"><img data-id="1519082274554-1ca37fb8abb7" data-w="700" alt="Cold brew coffee dripping slowly" loading="lazy"></div><figcaption><h3>Caspian Cold Brew</h3><p>18-hour steep with orange peel. 9.00 AZN</p></figcaption></figure>
+<figure class="fav"><div class="ph arch"><img data-id="1495474472287-4d71bcdd2085" data-w="700" alt="Two flat whites with latte art" loading="lazy"></div><figcaption><h3>Cardamom Flat White</h3><p>Double ristretto, a breath of cardamom. 8.50 AZN</p></figcaption></figure>
+<figure class="fav"><div class="ph arch"><img data-id="1515823064-d6e0c04616a7" data-w="700" alt="Matcha latte with leaf latte art" loading="lazy"></div><figcaption><h3>Rose Matcha</h3><p>Ceremonial matcha with soft rose. 10.50 AZN</p></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap reveal">
+<h2>Inside Khazri</h2>
+<div class="gallery">
+<figure class="ph"><img data-id="1501339847302-ac426a4a7cbb" data-w="1000" alt="Café interior with warm lights" loading="lazy"><figcaption>The room</figcaption></figure>
+<figure class="ph"><img data-id="1453614512568-c4024d13c247" data-w="700" alt="Barista behind the bar" loading="lazy"><figcaption>The bar</figcaption></figure>
+<figure class="ph"><img data-id="1555507036-ab1f4038808a" data-w="700" alt="Golden croissants" loading="lazy"><figcaption>Morning bake</figcaption></figure>
+<figure class="ph"><img data-id="1521017432531-fbd92d768814" data-w="900" alt="Café seating by the window" loading="lazy"><figcaption>Shared tables</figcaption></figure>
+<figure class="ph"><img data-id="1578985545062-69928b1d9587" data-w="900" alt="Chocolate cake" loading="lazy"><figcaption>Desserts</figcaption></figure>
+<figure class="ph"><img data-id="1445116572660-236099ec97a0" data-w="900" alt="Café table by the window" loading="lazy"><figcaption>Atmosphere</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="alt" id="visit">
+<div class="wrap two reveal">
+<div>
+<h2>Opening hours</h2>
+<p class="status" id="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="statusText"></span></p>
+<dl>
+<div data-days="1234"><dt>Monday to Thursday</dt><dd>08:00 – 22:00</dd></div>
+<div data-days="5"><dt>Friday</dt><dd>08:00 – 23:00</dd></div>
+<div data-days="6"><dt>Saturday</dt><dd>09:00 – 23:00</dd></div>
+<div data-days="0"><dt>Sunday</dt><dd>09:00 – 22:00</dd></div>
+</dl>
+</div>
+<div>
+<svg class="map" viewBox="0 0 500 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrative map of Nizami Street">
+<path d="M0 300Q180 250 500 320V380H0Z" fill="var(--caramel)" opacity=".28"/>
+<path d="M-20 80L520 130M-20 200L520 210M90-20L130 290M260-20L250 300M400-20L360 310" stroke="var(--soft)" stroke-opacity=".45" stroke-width="14" fill="none"/>
+<path d="M250 185c-45-48-30-82 0-82s45 34 0 82Z" fill="var(--brown)"/><circle cx="250" cy="130" r="9" fill="var(--bg)"/>
+<text x="292" y="112" fill="var(--soft)" font-family="Inter,system-ui,sans-serif" font-size="11" letter-spacing="1.5" transform="rotate(5 292 112)">NIZAMI STREET</text>
+</svg>
+<address>42 Nizami Street, Sabail, Baku AZ1000, Azerbaijan</address>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Nizami+Street+Baku" target="_blank" rel="noopener">Open Nizami Street in Maps</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer id="contact">
+<div class="wrap foot-grid">
+<div class="foot-brand">
+<a class="logo" href="#home">Khazri</a>
+<p>Slow coffee in the city of winds.</p>
+</div>
+<div>
+<h3>Find us</h3>
+<address>42 Nizami Street, Baku<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Nizami+Street+Baku" target="_blank" rel="noopener">Open Nizami Street in Maps</a></address>
+</div>
+<div>
+<h3>Say hello</h3>
+<address>
+<a href="tel:+994120000000">+994 12 000 00 00</a><br>
+<a href="mailto:hello@khazri.example">hello@khazri.example</a><br>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram: @khazri.coffee</a>
+</address>
+</div>
+</div>
+<div class="wrap foot-bottom">
+<small>© <span id="year">2026</span> Khazri Coffee House</small>
+<small><span>Photography by Unsplash</span> · <a href="https://unsplash.com/license" target="_blank" rel="noopener">Free license</a></small>
+<a class="top" href="#home">Back to top</a>
+</div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const photo=(id,w=480)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=74&w=${w}`;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const noimg=img=>{img.style.visibility="hidden";const f=img.closest("figure");if(f)f.classList.add("noimg")};
+$$("img[data-id]").forEach(img=>{
+ const w=+img.dataset.w||700;
+ img.addEventListener("error",()=>noimg(img),{once:true});
+ img.decoding="async";
+ img.src=photo(img.dataset.id,w);
+ if(w>500)img.srcset=`${photo(img.dataset.id,480)} 480w, ${photo(img.dataset.id,w)} ${w}w`;
+});
+const menu={
+"Espresso":[["House Espresso","Cocoa and dried fig, a long sweet finish.",4.5],["Single-Origin Espresso","Rotating seasonal lot, bright and aromatic.",5.5]],
+"Americano":[["Classic Americano","Double shot opened up with hot water.",5],["Iced Orange Americano","Over ice with a fresh orange slice.",7]],
+"Cappuccino":[["Classic Cappuccino","Equal comfort of espresso, milk and foam.",6.5],["Cinnamon Cappuccino","Finished with freshly ground cinnamon.",7]],
+"Latte":[["House Latte","Mellow, creamy and gently sweet.",7],["Saffron Honey Latte","Saffron and mountain honey.",9.5]],
+"Flat White":[["Flat White","Double ristretto under fine microfoam.",7.5],["Cardamom Flat White","Warm spice, deep coffee.",8.5]],
+"Mocha":[["Dark Mocha","Espresso, 70% chocolate and steamed milk.",8.5],["White Mocha","White chocolate with a pinch of sea salt.",8.5]],
+"Caramel Macchiato":[["Caramel Macchiato","Vanilla milk, espresso, caramel lattice.",9],["Iced Caramel Macchiato","Layered over ice for warm afternoons.",9.5]],
+"Cold Brew":[["Slow Cold Brew","Steeped 18 hours, smooth and low in acidity.",8],["Caspian Cold Brew","Our cold brew with orange peel.",9]],
+"Iced Latte":[["Iced Latte","Chilled milk and a double shot.",7.5],["Iced Vanilla Latte","Real vanilla bean syrup.",8.5]],
+"Matcha Latte":[["Matcha Latte","Ceremonial-grade matcha, hot or iced.",9.5],["Rose Matcha","Matcha with a soft rose note.",10.5]],
+"Hot Chocolate":[["House Hot Chocolate","Thick, dark and velvety.",8],["Hazelnut Hot Chocolate","Roasted hazelnut and soft cream.",9]],
+"Fresh Tea":[["Azerbaijani Black Tea","Pot of tea with lemon, served in armudu glasses.",6],["Mint & Thyme Infusion","Fresh herbs, naturally caffeine-free.",6.5]]};
+
+const IMG={
+"House Espresso":"1510707577719-ae7c14805e3a",
+"Single-Origin Espresso":"1559496417-e7f25cb247f3",
+"Classic Americano":"1514432324607-a09d9b4aefdd",
+"Iced Orange Americano":"1499638673689-79a0b5115d87",
+"Classic Cappuccino":"1572442388796-11668a67e53d",
+"Cinnamon Cappuccino":"1503481766315-7a586b20f66d",
+"House Latte":"1541167760496-1628856ab772",
+"Saffron Honey Latte":"1459755486867-b55449bb39ff",
+"Flat White":"1561882468-9110e03e0f78",
+"Cardamom Flat White":"1507133750040-4a8f57021571",
+"Dark Mocha":"1572490122747-3968b75cc699",
+"White Mocha":"1563805042-7684c019e1cb",
+"Caramel Macchiato":"1512568400610-62da28bc8a13",
+"Iced Caramel Macchiato":"1461023058943-07fcbe16d735",
+"Slow Cold Brew":"1517959105821-eaf2591984ca",
+"Caspian Cold Brew":"1498804103079-a6351b050096",
+"Iced Latte":"1517701550927-30cf4ba1dba5",
+"Iced Vanilla Latte":"1558122104-355edad709f6",
+"Matcha Latte":"1536256263959-770b48d82b0a",
+"Rose Matcha":"1582793988951-9aed5509eb97",
+"House Hot Chocolate":"1542990253-0d0f5be5f0ed",
+"Hazelnut Hot Chocolate":"1594631252845-29fc4cc8cde9",
+"Azerbaijani Black Tea":"1564890369478-c89ca6d9cde9",
+"Mint & Thyme Infusion":"1523920290228-4f321a939b4c"};
+
+let lang='en',cur='All';
+const S={};
+const add=s=>s.trim().split('\n').forEach(l=>{const[k,ru,az]=l.split('|');S[k]=[ru,az||k]});
+add(`
+All|Все|Hamısı
+Close|Закрыть|Bağla
+Menu|Меню|Menyu
+About|О нас|Haqqımızda
+Favorites|Избранное|Seçilmişlər
+Gallery|Галерея|Qalereya
+Visit|Визит|Ziyarət
+Contact|Контакты|Əlaqə
+Skip to content|К содержимому|Məzmuna keç
+Slow…|Неспешный кофе в городе ветров.|Küləklər şəhərində tələsməyən qəhvə.
+Carefully…|Отборные зёрна, вдумчивое приготовление и тёплая выпечка в спокойном зале в центре Баку. Укройтесь от ветра и останьтесь подольше.|Seçmə dənələr, səbirlə dəmləmə və isti şirniyyat Bakının mərkəzində sakit məkanda. Küləkdən sığının və bir az qalın.
+Explore Our Menu|Смотреть меню|Menyuya baxın
+Visit Us|В гости|Bizə gəlin
+Named…|Названы в честь северного ветра|Adımız şimal küləyindəndir
+When…|Когда с Каспия дует хазри, Баку ищет тёплое место. Мы хотели им стать.|Xəzərdən xəzri əsəndə Bakı isti bir guşə axtarır. Biz həmin guşə olmaq istədik.
+We began…|Мы начали с одной кофемашины и простого правила: ни одной чашки в спешке. Сегодня мы выбираем сезонные моносорта, обжариваем малыми партиями и печём каждое утро. Как за долгим азербайджанским чаепитием, здесь вас никто не торопит.|Bir qəhvə maşını və sadə bir qayda ilə başladıq: heç bir fincan tələsik hazırlanmır. Bu gün mövsümi dənələr seçir, kiçik partiyalarla qovurur və hər səhər bişiririk. Uzun Azərbaycan çay süfrəsində olduğu kimi, burada sizi heç kim tələsdirmir.
+Our menu|Наше меню|Menyumuz
+Prices…|Цены в AZN. Овсяное или миндальное молоко +1.50, доп. шот +1.50. Сообщите нам об аллергии.|Qiymətlər AZN ilə. Yulaf və ya badam südü +1.50, əlavə şot +1.50. Allergiyanız barədə bizə bildirin.
+Our favorites|Наши фавориты|Sevimlərimiz
+Four drinks…|Четыре напитка, за которыми возвращаются.|Qonaqlarımızın təkrar-təkrar istədiyi dörd içki.
+Saffron,…|Шафран, горный мёд, нежное молоко. 9.50 AZN|Zəfəran, dağ balı, zərif süd. 9.50 AZN
+18-hour…|18 часов настаивания с цедрой апельсина. 9.00 AZN|Portağal qabığı ilə 18 saat dəmlənir. 9.00 AZN
+Double ristretto,…|Двойной ристретто с ноткой кардамона. 8.50 AZN|İkiqat ristretto və hil ətri. 8.50 AZN
+Ceremonial matcha…|Церемониальная матча с розой. 10.50 AZN|Mərasim matçası və qızılgül. 10.50 AZN
+Inside Khazri|Внутри Khazri|Khazri-nin içində
+The room|Зал|Zal
+The bar|Бар|Bar
+Morning bake|Утренняя выпечка|Səhər şirniyyatı
+Shared tables|Общие столы|Ortaq masalar
+Desserts|Десерты|Desertlər
+Atmosphere|Атмосфера|Atmosfer
+Opening hours|Часы работы|İş saatları
+Monday to Thursday|Понедельник – четверг|Bazar ertəsi – cümə axşamı
+Friday|Пятница|Cümə
+Saturday|Суббота|Şənbə
+Sunday|Воскресенье|Bazar
+42 Nizami Street, Sabail…|ул. Низами 42, Сабаиль, Баку AZ1000, Азербайджан|Nizami küçəsi 42, Səbail, Bakı AZ1000, Azərbaycan
+42 Nizami Street, Baku|ул. Низами 42, Баку|Nizami küçəsi 42, Bakı
+Open Nizami…|Улица Низами на карте|Nizami küçəsi xəritədə
+Say hello|Напишите нам|Bizimlə əlaqə
+Find us|Как нас найти|Bizi tapın
+Table requests…|Бронь столов, частные утра и заказ зёрен: звоните или пишите.|Masa sifarişi, özəl səhərlər və qəhvə dənəsi: zəng edin və ya yazın.
+Specialty coffee · Baku · Since 2016|Спешелти-кофе · Баку · с 2016 года|Spesialti qəhvə · Bakı · 2016-dan
+Photography by Unsplash|Фотографии — Unsplash|Fotoqraflar: Unsplash
+Free license|Свободная лицензия|Pulsuz lisenziya
+Back to top|Наверх|Yuxarı`);
+const C='Эспрессо|Американо|Капучино|Латте|Флэт уайт|Мокка|Карамель макиато|Колд брю|Айс-латте|Матча латте|Горячий шоколад|Свежий чай'.split('|');
+const CA={Americano:'Amerikano',Cappuccino:'Kapuçino','Iced Latte':'Buzlu Latte','Hot Chocolate':'İsti şokolad','Fresh Tea':'Təzə çay'};
+Object.keys(menu).forEach((k,i)=>S[k]=[C[i],CA[k]||k]);
+const M=`Фирменный эспрессо|Какао и инжир, долгое сладкое послевкусие.|Ev espressosu|Kakao və əncir, uzun şirin dad.
+Моносорт эспрессо|Сезонный лот, яркий и ароматный.|Tək mənşəli espresso|Mövsümi dənə, parlaq və ətirli.
+Классический американо|Двойной шот с горячей водой.|Klassik amerikano|İsti su ilə ikiqat şot.
+Апельсиновый айс-американо|Со льдом и долькой апельсина.|Portağallı buzlu amerikano|Buz və təzə portağal dilimi ilə.
+Классический капучино|Гармония эспрессо, молока и пены.|Klassik kapuçino|Espresso, süd və köpüyün tarazlığı.
+Капучино с корицей|Со свежемолотой корицей.|Darçınlı kapuçino|Təzə üyüdülmüş darçınla.
+Фирменный латте|Мягкий, сливочный, чуть сладкий.|Ev lattesi|Yumşaq, kremli, azca şirin.
+Шафрановый латте с мёдом|Шафран и горный мёд.|Zəfəranlı ballı latte|Zəfəran və dağ balı.
+Флэт уайт|Двойной ристретто и тонкая микропена.|Flat White|İkiqat ristretto və incə mikroköpük.
+Флэт уайт с кардамоном|Тёплая пряность, глубокий кофе.|Hilli Flat White|İsti ədviyyə, dərin qəhvə dadı.
+Тёмный мокка|Эспрессо, шоколад 70% и молоко.|Tünd mokka|Espresso, 70% şokolad və süd.
+Белый мокка|Белый шоколад и щепотка морской соли.|Ağ mokka|Ağ şokolad və bir çimdik dəniz duzu.
+Карамель макиато|Ванильное молоко, эспрессо, карамель.|Karamel makiato|Vanilli süd, espresso, karamel.
+Айс карамель макиато|Слоями со льдом для тёплых дней.|Buzlu karamel makiato|İsti günlər üçün buzla qat-qat.
+Медленный колд брю|18 часов настаивания, мягкий, низкая кислотность.|Yavaş cold brew|18 saat dəmlənir, yumşaq, az turş.
+Каспийский колд брю|Наш колд брю с цедрой апельсина.|Xəzər cold brew|Portağal qabığı ilə cold brew.
+Айс-латте|Холодное молоко и двойной шот.|Buzlu latte|Soyuq süd və ikiqat şot.
+Ванильный айс-латте|Сироп из настоящей ванили.|Vanilli buzlu latte|Əsl vanil siropu ilə.
+Матча латте|Церемониальная матча, горячая или со льдом.|Matça latte|Mərasim matçası, isti və ya buzlu.
+Розовая матча|Матча с мягкой ноткой розы.|Qızılgüllü matça|Zərif qızılgül notlu matça.
+Горячий шоколад|Густой, тёмный, бархатистый.|İsti şokolad|Qatı, tünd, məxməri.
+Фундучный горячий шоколад|Жареный фундук и нежные сливки.|Fındıqlı isti şokolad|Qovrulmuş fındıq və yumşaq qaymaq.
+Азербайджанский чёрный чай|Чайник с лимоном, в стаканах армуды.|Azərbaycan qara çayı|Limonlu çaynik, armudu stəkanda.
+Мята и чабрец|Свежие травы, без кофеина.|Nanə və kəklikotu|Təzə otlar, kofeinsiz.`.split('\n');
+Object.values(menu).flat().forEach(([n,d],i)=>{const[rn,rd,an,ad]=M[i].split('|');S[n]=[rn,an];S[d]=[rd,ad]});
+const t=s=>lang==='en'||!S[s]?s:S[s][lang==='ru'?0:1];
+const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+for(let n;n=w.nextNode();){const x=n.nodeValue.trim();if(!x)continue;const k=S[x]?x:Object.keys(S).find(k=>k.endsWith('…')&&x.startsWith(k.slice(0,-1)));if(k)nodes.push([n,x,k])}
+const box=$("#items"),bar=$("#filters");let timer;
+function render(c){
+ cur=c;
+ box.innerHTML=Object.entries(menu).flatMap(([cat,items])=>(c==="All"||cat===c)?items.map(([name,desc,price])=>`<article class="item"><figure class="ph arch"><img src="${photo(IMG[name],480)}" alt="${esc(t(name))}" width="400" height="500" loading="lazy" decoding="async" onerror="this.closest('figure').classList.add('noimg');this.style.visibility='hidden'"></figure><div class="item-body"><span class="kind">${esc(t(cat))}</span><div class="row"><h3>${esc(t(name))}</h3><b>${price.toFixed(2)} AZN</b></div><p>${esc(t(desc))}</p></div></article>`):[]).join("");
+}
+["All",...Object.keys(menu)].forEach(c=>{
+ const b=document.createElement("button");b.type="button";b.textContent=c;b.dataset.c=c;b.setAttribute("aria-pressed",c==="All");b.setAttribute("aria-controls","items");
+ b.onclick=()=>{[...bar.children].forEach(x=>x.setAttribute("aria-pressed",x===b));box.classList.add("out");clearTimeout(timer);timer=setTimeout(()=>{render(c);box.classList.remove("out")},220)};
+ bar.append(b);
+});
+render("All");
+
+const burger=$("#burger"),links=$("#links");
+const toggle=o=>{links.classList.toggle("open",o);burger.setAttribute("aria-expanded",String(o));burger.textContent=t(o?"Close":"Menu")+(o?" ✕":" ☰")};
+burger.onclick=()=>toggle(!links.classList.contains("open"));
+links.onclick=e=>{if(e.target.closest("a"))toggle(false)};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&links.classList.contains("open")){toggle(false);burger.focus()}});
+document.addEventListener("click",e=>{if(links.classList.contains("open")&&!e.target.closest("nav"))toggle(false)});
+const header=document.querySelector("header");
+const onScroll=()=>header.classList.toggle("scrolled",scrollY>6);
+onScroll();addEventListener("scroll",onScroll,{passive:true});
+
+if("IntersectionObserver"in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -60px"});
+ $$(".reveal").forEach(e=>io.observe(e));
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#links a").forEach(a=>a.hash==="#"+e.target.id?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"))}),{rootMargin:"-45% 0px -50%"});
+ $$("section,footer").forEach(s=>spy.observe(s));
+}else $$(".reveal").forEach(e=>e.classList.add("in"));
+
+const statusEl=$("#status"),statusText=$("#statusText");
+const HOURS=[[540,1320],[480,1320],[480,1320],[480,1320],[480,1320],[480,1380],[540,1380]];
+const DAYS={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+const fmt=m=>`${String(Math.floor(m/60)).padStart(2,"0")}:${String(m%60).padStart(2,"0")}`;
+function bakuNow(){
+ const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Baku",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+ const g=t=>p.find(x=>x.type===t)?.value;
+ return {day:DAYS[g("weekday")],mins:+g("hour")*60+ +g("minute")};
+}
+const STATUS={
+ open:["Open until {time}","Открыто до {time}","{time}-a qədər açıqdır"],
+ closed:["Closed · opens {time}","Закрыто · откроется в {time}","Bağlıdır · {time}-da açılır"]
+};
+function updateStatus(){
+ const now=bakuNow(),[open,close]=HOURS[now.day];
+ const isOpen=now.mins>=open&&now.mins<close;
+ let time=isOpen?close:open;
+ if(!isOpen&&now.mins>=close)time=HOURS[(now.day+1)%7][0];
+ const i=lang==="ru"?1:lang==="az"?2:0;
+ statusText.textContent=(isOpen?STATUS.open:STATUS.closed)[i].replace("{time}",fmt(time));
+ statusEl.classList.toggle("closed",!isOpen);
+}
+function markToday(){
+ const {day}=bakuNow();
+ $$("dl div").forEach(d=>{const on=d.dataset.days.includes(String(day));d.classList.toggle("today",on);if(on)d.setAttribute("aria-current","date");else d.removeAttribute("aria-current")});
+}
+
+function setLang(l){
+ lang=l;document.documentElement.lang=l;
+ nodes.forEach(([n,o,k])=>n.nodeValue=l==="en"?o:S[k][l==="ru"?0:1]);
+ [...bar.children].forEach(b=>b.textContent=t(b.dataset.c));
+ $$(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===l)));
+ toggle(links.classList.contains("open"));
+ render(cur);
+ updateStatus();
+ try{localStorage.setItem("khazri-lang",l)}catch(e){}
+}
+$$(".lang button").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+let saved=null;
+try{saved=localStorage.getItem("khazri-lang")}catch(e){}
+const navLang=(navigator.language||"en").slice(0,2).toLowerCase();
+lang=saved&&["en","ru","az"].includes(saved)?saved:(navLang==="ru"?"ru":navLang==="az"?"az":"en");
+$("#year").textContent=new Date().getFullYear();
+markToday();
+setInterval(()=>{updateStatus();markToday()},60000);
+setLang(lang);
+</script>
+</body>
+</html>
